@@ -3,6 +3,8 @@
 
 **Gazi Üniversitesi Teknoloji Fakültesi algoritma ve programlamaya giriş projesi 1. şube 27. grup**
 
+hatalar.dat dosyasına sayılar girilir, mors.txt dosyasında çıktılar yer alır.
+
 
 **Projeyi hazırlayanlar:**
 
