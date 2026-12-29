@@ -9,7 +9,7 @@
    * Oghuz Huseynli - 25181616074
    * Abdulmutalib Cinaytar - 26181616049
 
-**Dersin öğretim üyesi**: Doç. Dr. Murat DÖRTERLER
+**Dersin öğretim üyesi**: Doç. Dr. Murat DÖRTERLER  
 **Araştırma görevlisi**: Arş. Gör. Büşra Duygu ÇELİK
 
 
