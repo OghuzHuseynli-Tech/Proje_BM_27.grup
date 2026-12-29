@@ -14,9 +14,6 @@ void sayidanMorsaCevir(char *morsa, int sayi)
     //Sayıyı yazıya çeviren fonksiyon, yani string'e çevirir
     sprintf(rakamlar, "%d", sayi);
 
-
-    // 123 1 2 3
-
     //sonuçta strcat boş yerden eklemeye başlar
     morsa[0]= '\0';
 
